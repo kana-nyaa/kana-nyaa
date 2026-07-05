@@ -22,7 +22,7 @@
 
 - ‎Racists, ableists, homophobes, loli/shotacons, proshippers, incest shippers.‎
 > ‎I also block freely, so please be mindful of your actions and words.
-> - People under 13 or above 20, please IWC.
+> - People under 15 and above 25 please IWC.
 
 </details>
 
