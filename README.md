@@ -65,3 +65,7 @@ Span/Fil ｡ English w a bit of tagalog 𓂃 ࣪
 
 
 <img src="https://64.media.tumblr.com/d7d6082dd5f7720135f728dc65737254/89c2361a6b2db4a7-df/s1280x1920/4a7292e44e4f98c8dff11474e70ecf1fc3d54a78.pnj" width="100%">
+
+<p align="center">
+  <img src="https://media.tenor.com/R39RLgxRgHYAAAAM/hypmic-hypnosis-mic.gif" alt="Hypnosis Mic GIF" width="300" />
+</p>
